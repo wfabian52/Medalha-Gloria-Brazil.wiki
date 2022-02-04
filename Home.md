@@ -1,6 +1,8 @@
 Welcome to the Medalha-Gloria-Brazil wiki!
 Classificação
-10 INSÍGNIAS E OBJETOS CERIMONIAIS E/OU COMEMORATIVOS > 10.2 Objetos Cerimoniais e/ou Comemorativos > 10.2.1 Objetos cerimoniais e/ou comemorativos: segundo a forma e o significado
+INSÍGNIAS E OBJETOS CERIMONIAIS E/OU COMEMORATIVOS > 
+Objetos Cerimoniais e/ou Comemorativos > 
+Objetos cerimoniais e/ou comemorativos: segundo a forma e o significado
 
 Denominação
 Medalha
